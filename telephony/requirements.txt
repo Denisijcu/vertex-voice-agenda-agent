@@ -3,4 +3,4 @@
 faster-whisper==1.2.1
 piper-tts==1.8.0
 numpy==2.5.5
-httpx==0.28.1
+httpx==0.29.0
